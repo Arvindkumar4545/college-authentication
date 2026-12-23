@@ -37,6 +37,7 @@ jobs:
         working-directory: frontend
         env:
           VITE_API_URL: https://college-authentication-api.onrender.com/api
+          VITE_BASE_PATH: /college-authentication/
         run: npm run build
 
       - name: Configure Pages

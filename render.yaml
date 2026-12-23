@@ -3,6 +3,7 @@ services:
     name: college-authentication-api
     runtime: node
     rootDir: backend
+    plan: free
     buildCommand: npm install
     startCommand: npm start
     healthCheckPath: /
